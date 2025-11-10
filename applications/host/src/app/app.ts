@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
-import { RouterModule } from '@angular/router';
-import { NxWelcome } from './nx-welcome';
+import { CommonModule } from '@angular/common';
+import { FeatureA } from '@mfe/feature-a';
+import { FeatureB } from '@mfe/feature-b';
 
 @Component({
-  imports: [NxWelcome, RouterModule],
+  imports: [CommonModule,FeatureA, FeatureB],
   selector: 'app-root',
   templateUrl: './app.html',
   styleUrl: './app.scss',

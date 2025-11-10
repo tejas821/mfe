@@ -14,7 +14,10 @@
     "skipLibCheck": true,
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
-    "paths": {}
+    "paths": {
+      "@mfe/feature-a": ["packages/feature-a/src/index.ts"],
+      "@mfe/feature-b": ["packages/feature-b/src/index.ts"]
+    }
   },
   "exclude": ["node_modules", "tmp"]
 }
