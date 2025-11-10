@@ -2,7 +2,7 @@ export default {
   displayName: 'host',
   preset: '../../jest.preset.js',
   setupFilesAfterEnv: ['<rootDir>/src/test-setup.ts'],
-  coverageDirectory: '../../coverage/apps/host',
+  coverageDirectory: '../../coverage/applications/host',
   transform: {
     '^.+\\.(ts|mjs|js|html)$': [
       'jest-preset-angular',
