@@ -1,0 +1,8 @@
+@use 'index' as *;
+p { 
+    color: $color-white; 
+    cursor: pointer;
+    &:hover{
+        color:$color-primary;
+    }
+}

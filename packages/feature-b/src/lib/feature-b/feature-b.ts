@@ -8,7 +8,7 @@ import { FormsModule } from '@angular/forms';
   selector: 'lib-feature-b',
   imports: [CommonModule, FormsModule, MessageModule],
   templateUrl: './feature-b.html',
-  styleUrl: './feature-b.css',
+  styleUrl: './feature-b.scss',
 })
 export class FeatureB {
   private port = inject<FeatureMessagePort>(FEATURE_MESSAGE);

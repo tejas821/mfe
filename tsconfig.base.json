@@ -16,7 +16,8 @@
     "baseUrl": ".",
     "paths": {
       "@mfe/feature-a": ["packages/feature-a/src/index.ts"],
-      "@mfe/feature-b": ["packages/feature-b/src/index.ts"]
+      "@mfe/feature-b": ["packages/feature-b/src/index.ts"],
+      "@mfe/common-asset": ["packages/common-asset/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

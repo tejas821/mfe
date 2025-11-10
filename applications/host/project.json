@@ -20,9 +20,17 @@
           {
             "glob": "**/*",
             "input": "applications/host/public"
-          }
+          },
+          { "input": "packages/common-asset/src/lib/assets", "glob": "**/*", "output": "assets" }
         ],
-        "styles": ["applications/host/src/styles.scss"]
+        "styles": [
+          "applications/host/src/styles.scss",
+          "primeicons/primeicons.css",
+          "primeflex/primeflex.css"
+        ],
+        "stylePreprocessorOptions": {
+          "includePaths": ["packages/common-asset/src/lib/styles"]
+        }
       },
       "configurations": {
         "production": {

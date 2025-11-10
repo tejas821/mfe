@@ -8,7 +8,7 @@ import { FEATURE_MESSAGE, FeatureMessagePort } from '@mfe/feature-b';
   selector: 'lib-feature-a',
   imports: [CommonModule,ButtonModule],
   templateUrl: './feature-a.html',
-  styleUrl: './feature-a.css',
+  styleUrl: './feature-a.scss',
 })
 export class FeatureA {
   private msg = inject<FeatureMessagePort>(FEATURE_MESSAGE);

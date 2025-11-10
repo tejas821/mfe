@@ -3,7 +3,9 @@
   "version": "0.0.1",
   "peerDependencies": {
     "@angular/common": "^20.3.0",
-    "@angular/core": "^20.3.0"
+    "@angular/core": "^20.3.0",
+    "primeng": "^20.3.0",
+    "@mfe/feature-b": "0.0.1"
   },
   "sideEffects": false
 }
